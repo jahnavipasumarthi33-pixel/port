@@ -1,0 +1,46 @@
+JAHNAVI PASUMARTHI
+Sathupally | 9392044591 | jahnavipasumarthi33@gmail.com
+
+SUMMARY
+To secure challenging positioning are reputable organization where I can utilize and further develop my technical skills, expand my knowledge, and contribute to the company's success.
+
+TECHNICAL SKILLS
+Programming Languages : C, JAVA, PYTHON
+Database : SQL
+
+CERTIFICATIONS
+1. Data Science For Beginners By NPTEL
+2. Hackathon & Workshop on Data Science-ML & AI
+3. Cisco networking academy certification in programming essential in C
+
+EDUCATION
+B. Tech, Artificial Intelligence & Machine learning
+2023-26
+Mother Teresa Institute of Science & Technology, Sathupally
+Aggregate: 8.0
+
+Diploma
+2020-23
+Mother Teresa institute of science and Technology, Sathupally
+Aggregate: 7.41% in ECE
+
+10Th Class
+2019-20
+Krishnaveni Talent school, sathupally
+Aggregate: 9.7
+
+PROJECTS
+Automatic Dustbin Using Arduino Uno
+- Designed and implemented an Arduino-based automatic dustbin using ultrasonic sensors, Led, buzzer and a servo motor for contactless lid opening. Programmed sensor-triggered actions, optimized response time, and ensured efficient power usage for real-time operation
+
+Breast Cancer Prediction
+Breast cancer prediction models leverage machine learning (ML) and artificial intelligence (AI) to analyse clinical, genetic, and imaging data to identify malignant tumours early, often achieving accuracies exceeding 95%. These models, such as Random Forest (RF), Support Vector Machines (SVM), and Convolutional Neural Networks (CNN), analyse features like breast density, patient demographics, and tumour texture to provide high-precision diagnoses, often outperforming traditional screening methods.
+
+House Price Prediction
+A house price prediction project on a resume should highlight your ability to handle regression problems, clean messy real estate data, and apply machine learning algorithms to uncover trends. It is a strong project for data science roles, demonstrating expertise in feature engineering and predictive modeling.
+
+I hereby declare that the above information is true and correct to the best of my knowledge and belief.
+
+PLACE: Sathupally
+
+Jahnavi Pasumarthi
